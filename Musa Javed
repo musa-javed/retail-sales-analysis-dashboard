@@ -1,0 +1,69 @@
+# Retail Sales Analysis Dashboard
+
+## Project Overview
+This project analyses retail sales data and presents important business information through an interactive dashboard. It helps users explore sales performance, product categories, customer purchases, payment methods and store locations.
+
+## Objectives
+- Analyse total sales and order performance.
+- Identify top-selling products and categories.
+- Explore monthly sales trends.
+- Compare sales across locations.
+- Understand payment method usage.
+- Display important business metrics in an interactive dashboard.
+
+## Tools & Technologies
+- Python
+- Pandas
+- Streamlit
+- Plotly
+- Jupyter Notebook / Kaggle
+
+## Dashboard Features
+- Total Revenue
+- Total Orders
+- Total Quantity Sold
+- Average Order Value
+- Monthly Sales Trend
+- Sales by Category
+- Top 10 Products
+- Sales by Location
+- Payment Method Analysis
+- Category Filter
+
+## Dataset
+The dataset contains retail transaction information, including transaction ID, customer ID, product category, item, quantity, price, total spending, payment method, location and transaction date.
+
+## Project Files
+- `app.py` — Dashboard application
+- `retail_sales_clean.csv` — Cleaned dataset
+- `requirements.txt` — Required Python libraries
+
+## How to Run
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/retail-sales-analysis-dashboard.git
+   ```
+
+2. Open the project folder:
+   ```bash
+   cd retail-sales-analysis-dashboard
+   ```
+
+3. Install the required libraries:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Run the dashboard:
+   ```bash
+   streamlit run app.py
+   ```
+
+## Project Status
+Completed data analysis and initial dashboard development. Further improvements and deployment are planned.
+
+## Author
+**Sardar Mousa**
+
+GitHub: https://github.com/musa javed
